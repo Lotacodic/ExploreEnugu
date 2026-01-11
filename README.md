@@ -2,6 +2,10 @@
 
 A modern, responsive webpage showcasing the top activities, culture, and sports in Enugu, Nigeria.
 
+## Live Demo
+
+Checkout the project live here: https://exploreenugu.netlify.app/
+
 ## Features
 
 - Hero header with beautiful imagery and city tagline
